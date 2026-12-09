@@ -735,3 +735,13 @@ One heads-up from the inside: build in this space for a week and you learn that 
 **🌐 God's Eye View. No place left behind.**
 
 </div>
+
+## Monarch Ω cross-repository research index — 2026-12-09
+
+Role in the integration roadmap: Authorized visualization and privacy controls.
+
+- [Sophia experimental integration hub](https://github.com/indigomoon1986-eng/sophia-agentic-orchestration-experimental): bounded phase dynamics, geometric instruction interchange, local signed federation and temporal memory lineage.
+- [ExaForge](https://github.com/indigomoon1986-eng/ExaForge): numerical execution and verification reference.
+- [Veritas Mesh](https://github.com/indigomoon1986-eng/Veritas-Mesh): candidate authenticated transport boundary.
+
+Witness → Relate → Test → Become. Preserve canonical definitions and human authorization. Require pinned dependencies, typed interfaces, reproducible fixtures and independent evidence before promotion. Hashes alone do not authenticate claims. This documentation records candidate research relationships, not completed native adapters, deployment, physical discoveries or cross-repository acceptance.
